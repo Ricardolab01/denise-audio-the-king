@@ -69,3 +69,4 @@ The M/S switch applies mid-side processing across the full band set, letting you
 Denise Audio and The King are trademarks of their respective owners. Windows is a trademark of Microsoft Corporation. Plugin behavior may vary by host and audio interface driver version.
 
 <!-- m:c333963eeb -->
+
